@@ -1,9 +1,9 @@
 {
   "scripts": {
-    "build": "tsc -b",
-    "start": "node dist/index.js",
+    "build": "node init && tsc -b",
+    "start": "node init && node dist/index.js",
     "watch": "tsc -b --watch",
-    "dev": "concurrently \"npm run watch\" \"nodemon\""
+    "dev": "node init && concurrently \"npm run watch\" \"nodemon\""
   },
   "dependencies": {
     "@types/cors": "^2.8.19",
